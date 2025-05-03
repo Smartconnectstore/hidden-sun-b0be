@@ -1,0 +1,16 @@
+{
+  "compatibility_date": "2025-04-01",
+  "main": "src/index.ts",
+  "name": "hidden-sun-b0be",
+  "upload_source_maps": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_id": "04e6b8e3-bd8b-4058-9f52-82e0a380d7c3",
+      "database_name": "rough-forest-1ad5-d1"
+    }
+  ],
+  "observability": {
+    "enabled": true
+  }
+}
